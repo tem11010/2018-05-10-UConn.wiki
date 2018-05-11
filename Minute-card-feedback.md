@@ -2,6 +2,7 @@
 
 ## Green
 - Git Bash on terminal started making sense
+- Git Bash + committing
 - Tying back git interface with RStudio was helpful
 - I would like another overview of using Git in RStudio.  Thanks
 - Really good intro to Git and understanding GitHub.  Definitely made me interested how I can use this
@@ -16,6 +17,7 @@
 - Nice tutorial style.  Easy to follow
 - Easy step by step directions
 - Clean walkthrough for Git
+- Git seems awesome!
 - Learnt something completely new to follow better the codes [sic]
 - Fun guy teaching.  I really like guacamole
 - Humour
@@ -31,6 +33,7 @@
 - Conflict exercise hard to follow
 - Confusing conflict - very long
 - Time management
+- Too fast!
 - Needed more time to get through Git content.  Too rushed through collaboration example.  Too difficult to follow along from there
 - Went through the materials very quickly, but otherwise good!
 - Afternoon was good but last hour or so a bit fast
