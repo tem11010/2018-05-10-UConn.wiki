@@ -1,3 +1,11 @@
+Day 1 morning (R part 1)
+
+## Green
+- 
+
+## Red
+- 
+
 # Day 1 afternoon (Git)
 
 ## Green
@@ -46,3 +54,20 @@
 - I wish a little more time had been dedicated to the intersection of R and Git, because I'm not going to retain any of it
 - Difficult to follow.  I would liked to understand the purpose of using Git as it related to R before doing through the tutorial
 - The ending was too rushed to really absorb it
+
+Day 2 morning (R part 2)
+
+## Green
+- 
+
+## Red
+- 
+
+
+Day 2 afternoon (SQL)
+
+## Green
+- 
+
+## Red
+- 
