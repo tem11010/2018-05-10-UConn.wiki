@@ -1,1 +1,1 @@
-- [Stickies feedback](../wiki/Minute-card-feedback)
+- [Stickies feedback](../wiki/Stickies-feedback)
