@@ -1,4 +1,4 @@
-Day 1 morning (R part 1)
+# Day 1 morning (R part 1)
 
 ## Green
 - 
@@ -55,7 +55,7 @@ Day 1 morning (R part 1)
 - Difficult to follow.  I would liked to understand the purpose of using Git as it related to R before doing through the tutorial
 - The ending was too rushed to really absorb it
 
-Day 2 morning (R part 2)
+# Day 2 morning (R part 2)
 
 ## Green
 - 
@@ -64,7 +64,7 @@ Day 2 morning (R part 2)
 - 
 
 
-Day 2 afternoon (SQL)
+# Day 2 afternoon (SQL)
 
 ## Green
 - 
